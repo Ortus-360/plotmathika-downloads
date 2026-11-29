@@ -1,25 +1,25 @@
 # PlotMathika – Downloads
 
-PlotMathika verbindet 2D- und 3D-Grafiken, Kurvendiskussion, Mathematiktrainer,
-Tabellenkalkulation und einen Arbeitsblattgenerator.
+PlotMathika verbindet 2D- und 3D-Plots, Kurvendiskussion, Mathematiktrainer, PM-Calc, Arbeitsblätter und die Zeichenwerkstatt **Zirkel und Lineal**.
 
-- [PlotMathika 0.27.70 für Ubuntu amd64](plotmathika_0.27.70-1~download1_amd64.deb?raw=true)
-- [PlotMathika 0.27.70 für Windows x64](PlotMathika-0.27.70-Win64-Setup.exe?raw=true)
-- [Programmübersicht mit Screenshots](PlotMathika-Programmuebersicht.pdf)
+## Version 0.28.17
+
+- [Ubuntu amd64 – DEB-Paket](plotmathika_0.28.17-1_amd64.deb?raw=true)
+- [Windows x64 – Installationsprogramm](PlotMathika-0.28.17-Win64-Setup.exe?raw=true)
+- [Programmbroschüre mit Screenshots](PlotMathika-Programmuebersicht.pdf)
+- [Versionshistorie](Versionshistorie.md)
 - [SHA-256-Prüfsummen](SHA256SUMS)
 
-## Windows-Installation
+Unter Windows das Installationsprogramm ausführen. PlotMathika wird für das aktuelle Benutzerkonto installiert und erscheint im Startmenü.
 
-`PlotMathika-0.27.70-Win64-Setup.exe` starten. Das Setup installiert PlotMathika für das aktuelle Benutzerkonto und legt einen Eintrag im Startmenü an. Die Deinstallation ist über die Windows-Einstellungen möglich.
-
-## Ubuntu-Installation
-
-Im Ordner mit dem heruntergeladenen Paket ausführen.
+Unter Ubuntu im Downloadordner ausführen.
 
 ```bash
-sudo apt install './plotmathika_0.27.70-1~download1_amd64.deb'
+sudo apt install ./plotmathika_0.28.17-1_amd64.deb
 ```
 
-Anschließend **PlotMathika** im Anwendungsmenü öffnen. Der Download enthält
-Beispiele, Lehrdatensätze und den Lernplan für den Mathematiktrainer. Für den
-Zeitstrahl wird eine separate Inhaltsdatei benötigt.
+Die Pakete enthalten Beispiele, Lernmaterial und die Zeicheninstrumente. Der optionale KI-Dialog benötigt ein separat eingerichtetes lokales Modell. Der vollständige Zeitstrahl der Mathematikgeschichte benötigt eine separate Inhaltsdatei.
+
+## Zirkel und Lineal
+
+[Werkzeuge und freigestellte Notiz](screenshots/zirkel-und-lineal-werkzeuge.png) · [Koordinatensystem auf Millimeterpapier](screenshots/zirkel-und-lineal-millimeterpapier.png) · [Koordinatensystem auf Karopapier](screenshots/zirkel-und-lineal-karo.png)
