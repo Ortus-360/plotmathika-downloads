@@ -2,7 +2,11 @@
 
 PlotMathika verbindet 2D- und 3D-Plots, Kurvendiskussion, Mathematiktrainer, PM-Calc, Arbeitsblätter und die Zeichenwerkstatt **Zirkel und Lineal**.
 
-## Version 0.28.17
+Die Programmübersicht beschreibt den unter Windows und Ubuntu geprüften Programmstand **0.28.28**. Die untenstehenden Installationspakete sind weiterhin Version **0.28.17**.
+
+[Cover herunterladen](cover/PlotMathika-Cover-02-hell.png)
+
+## Installationspakete: Version 0.28.17
 
 - [Ubuntu amd64 – DEB-Paket](plotmathika_0.28.17-1_amd64.deb?raw=true)
 - [Windows x64 – Installationsprogramm](PlotMathika-0.28.17-Win64-Setup.exe?raw=true)
