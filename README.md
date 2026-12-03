@@ -11,7 +11,7 @@ Die Programmübersicht und die aktuellen Installationspakete beschreiben den Pro
 - [Ubuntu amd64 – DEB-Paket](plotmathika_0.28.28-1_amd64.deb?raw=true)
 - [Windows x64 – Installationsprogramm](PlotMathika-0.28.28-Win64-Setup.exe?raw=true)
 
-Der Windows-Installer wurde erstellt; die Installation konnte in der verfügbaren Wine-Umgebung nicht abschließend geprüft werden.
+Das Windows-Installationsprogramm enthält die Inhaltsdatei für den Zeitstrahl ohne Porträts. Sein Archiv und seine Inhalte wurden geprüft; ein vollständiger Installationstest unter Windows steht noch aus.
 
 ## Ältere Installationspakete: Version 0.28.17
 
@@ -29,7 +29,7 @@ Unter Ubuntu im Downloadordner ausführen.
 sudo apt install ./plotmathika_0.28.28-1_amd64.deb
 ```
 
-Die Pakete enthalten Beispiele, Lernmaterial und die Zeicheninstrumente. Der optionale KI-Dialog benötigt ein separat eingerichtetes lokales Modell. Der Zeitstrahl benötigt die [separate Inhaltsdatei ohne Porträts](zusatzdateien/mathematikgeschichte.json?raw=true). Unter Windows die Datei als `mathematikgeschichte.json` im Unterordner `data` der Installation ablegen (standardmäßig `%LOCALAPPDATA%\Programs\PlotMathika\data`).
+Die Pakete enthalten Beispiele, Lernmaterial und die Zeicheninstrumente. Der optionale KI-Dialog benötigt ein separat eingerichtetes lokales Modell. Im Ubuntu-Paket 0.28.28 benötigt der Zeitstrahl weiterhin die [separate Inhaltsdatei ohne Porträts](zusatzdateien/mathematikgeschichte.json?raw=true).
 
 ## Zirkel und Lineal
 
