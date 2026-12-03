@@ -1,3 +1,8 @@
+# Version 0.28.30 – 3. Dezember 2026
+
+- KI-Zeichnungen erkennen Skizzenzeilen auch bei der im Chat unterstützten Markdown-Formatierung. Mehrdeutige oder ungültige Angaben bleiben ausgeschlossen.
+- Ausgangsstand: Archiv 0.28.29-Endstand. Der gezielte Skizzentest und der Ubuntu-Build waren erfolgreich; das vollständige Versionsarchiv steht noch aus.
+
 # PlotMathika-Versionshistorie
 
 Erfasster Stand **0.28.29** vom **03.12.2026**. Die neuesten Versionen stehen oben.
