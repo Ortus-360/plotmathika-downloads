@@ -2,16 +2,29 @@
 
 PlotMathika verbindet 2D- und 3D-Plots, Kurvendiskussion, Mathematiktrainer, PM-Calc, Arbeitsblätter und die Zeichenwerkstatt **Zirkel und Lineal**.
 
-Die Programmübersicht und die aktuellen Installationspakete beschreiben den Programmstand **0.28.28**. Die Anwendung wurde unter Windows und Ubuntu geprüft.
+Die aktuellen Installationspakete enthalten den Programmstand **0.28.29**; die Programmübersicht beschreibt Version 0.28.28. Die Anwendung wurde unter Windows und Ubuntu geprüft.
 
 [Cover herunterladen](cover/PlotMathika-Cover-02-hell.png)
 
-## Installationspakete: Version 0.28.28
+## Installationspakete: Version 0.28.29
+
+- [Ubuntu amd64 – DEB-Paket](plotmathika_0.28.29-1_amd64.deb?raw=true)
+- [Windows x64 – Installationsprogramm](PlotMathika-0.28.29-Win64-Setup.exe?raw=true)
+- [Prüfsummen](SHA256SUMS)
+
+Modell und Ordner können ohne Anmeldung im Trainer gewählt werden. Die KI-Laufzeit ist enthalten; die Modelle werden einzeln von der Originalquelle geladen:
+
+- [Qwen3 1.7B Q8 (ca. 1,8 GB)](https://huggingface.co/Qwen/Qwen3-1.7B-GGUF/resolve/main/Qwen3-1.7B-Q8_0.gguf)
+- [Qwen3 4B Q4 (ca. 2,5 GB)](https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf)
+
+Unter Windows lädt der Startmenüeintrag **KI einrichten** eines oder beide Modelle in den Ordner `SLM` und prüft die SHA-256-Werte. Unter Ubuntu kann die heruntergeladene GGUF-Datei im Trainer über **Modell wählen** ausgewählt werden. Im Ubuntu-Systempaket ist der Standardordner `/usr/lib/plotmathika/SLM`; die Modelldatei darf auch im persönlichen Ordner liegen.
+
+Der Windows-Installer und das Ubuntu-Paket wurden auf ihren Inhalt geprüft; ein vollständiger Windows-Installationstest steht noch aus. Der Zeitstrahl ist ohne Porträts enthalten.
+
+## Vorherige Installationspakete: Version 0.28.28
 
 - [Ubuntu amd64 – DEB-Paket](plotmathika_0.28.28-1_amd64.deb?raw=true)
 - [Windows x64 – Installationsprogramm](PlotMathika-0.28.28-Win64-Setup.exe?raw=true)
-
-Das Windows-Installationsprogramm enthält die Inhaltsdatei für den Zeitstrahl ohne Porträts. Sein Archiv und seine Inhalte wurden geprüft; ein vollständiger Installationstest unter Windows steht noch aus.
 
 ## Ältere Installationspakete: Version 0.28.17
 
@@ -26,10 +39,10 @@ Unter Windows das Installationsprogramm ausführen. PlotMathika wird für das ak
 Unter Ubuntu im Downloadordner ausführen.
 
 ```bash
-sudo apt install ./plotmathika_0.28.28-1_amd64.deb
+sudo apt install ./plotmathika_0.28.29-1_amd64.deb
 ```
 
-Die Pakete enthalten Beispiele, Lernmaterial und die Zeicheninstrumente. Der optionale KI-Dialog benötigt ein separat eingerichtetes lokales Modell. Im Ubuntu-Paket 0.28.28 benötigt der Zeitstrahl weiterhin die [separate Inhaltsdatei ohne Porträts](zusatzdateien/mathematikgeschichte.json?raw=true).
+Die Pakete enthalten Beispiele, Lernmaterial und die Zeicheninstrumente. Der optionale KI-Dialog benötigt ein separat eingerichtetes lokales Modell. Bei Version 0.28.28 benötigt der Zeitstrahl unter Ubuntu die [separate Inhaltsdatei ohne Porträts](zusatzdateien/mathematikgeschichte.json?raw=true).
 
 ## Zirkel und Lineal
 

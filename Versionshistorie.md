@@ -1,6 +1,6 @@
 # PlotMathika-Versionshistorie
 
-Erfasster Stand **0.28.28** vom **02.12.2026**. Die neuesten Versionen stehen oben.
+Erfasster Stand **0.28.29** vom **03.12.2026**. Die neuesten Versionen stehen oben.
 
 **So ist das Datum zu lesen.** Bei „Windows-Archiv“ stammt es aus dem Feld `CreatedUTC` des Archivmanifests, umgerechnet auf deutsche Ortszeit. Es ist der Sicherungstag. Bei „Vorläufige Quellkopie“ dient das Änderungsdatum der Versionsangabe in der gesicherten `AppHelp.pas` als Anhaltspunkt. Für Vorläufer ohne datierten Quellstand steht „Datum offen“.
 
@@ -12,6 +12,7 @@ Erfasster Stand **0.28.28** vom **02.12.2026**. Die neuesten Versionen stehen ob
 
 | Version | Datum | Änderungen und Ergänzungen | Beleg |
 | --- | --- | --- | --- |
+| 0.28.29 | 03.12.2026 | Mathematiktrainer: Modelleinstellungen ohne Anmeldung, frei wählbare GGUF-Datei und SLM-Ordner im PlotMathika-Stammverzeichnis. Ubuntu- und Windows-Build, GUI-Auswahl und lokaler Modellserver geprüft; Installation unter Windows offen. | Vorläufiger Teststand |
 | 0.28.28 | 02.12.2026 | Zeichenwerkstatt: Winkelrastung in Schritten von 1° statt nur bei rechten Winkeln. Vorheriger Quellstand separat gesichert; unter Ubuntu und Windows vom Anwender geprüft. | Funktionsprüfung erfolgreich |
 | 0.28.27 | 02.12.2026 | Zeichenwerkstatt: Winkelrastung für freie Drehung mit Einrasten nahe rechten Winkeln. Vorheriger Quellstand separat gesichert; Sichtprüfung offen. | Vorläufiger Teststand |
 | 0.28.26 | 02.12.2026 | Zeichenwerkstatt: Rasterfang für Rasterpapiere auf 1 mm und Winkelraster auf 1° gesetzt. Vorheriger Quellstand separat gesichert; Sichtprüfung offen. | Vorläufiger Teststand |
