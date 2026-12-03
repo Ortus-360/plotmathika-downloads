@@ -29,7 +29,7 @@ Unter Ubuntu im Downloadordner ausführen.
 sudo apt install ./plotmathika_0.28.28-1_amd64.deb
 ```
 
-Die Pakete enthalten Beispiele, Lernmaterial und die Zeicheninstrumente. Der optionale KI-Dialog benötigt ein separat eingerichtetes lokales Modell. Der vollständige Zeitstrahl der Mathematikgeschichte benötigt eine separate Inhaltsdatei.
+Die Pakete enthalten Beispiele, Lernmaterial und die Zeicheninstrumente. Der optionale KI-Dialog benötigt ein separat eingerichtetes lokales Modell. Der Zeitstrahl benötigt die [separate Inhaltsdatei ohne Porträts](zusatzdateien/mathematikgeschichte.json?raw=true). Unter Windows die Datei als `mathematikgeschichte.json` im Unterordner `data` der Installation ablegen (standardmäßig `%LOCALAPPDATA%\Programs\PlotMathika\data`).
 
 ## Zirkel und Lineal
 
