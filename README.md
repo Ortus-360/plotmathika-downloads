@@ -15,6 +15,14 @@ Aktuell stehen das Windows-Installationsprogramm **0.28.47** und das Ubuntu-Pake
 
 **Windows:** Version 0.28.45 kann beim Start einen Bitmap-Fehler anzeigen. Bitte eine korrigierte Version ab 0.28.46 verwenden.
 
+## macOS: experimentelle Testversion für Apple Silicon
+
+- [PlotMathika 0.28.47 – macOS-Testversion herunterladen](PlotMathika-0.28.47-macOS-AppleSilicon-Test.dmg?raw=true)
+
+Diese erste Testversion ist für Macs mit Apple-Chip (M1 und neuer) gebaut. Sie wurde mit Lazarus für ARM64 kompiliert und das App-Paket auf dem Build-Rechner geprüft; die Anwendung wurde noch nicht auf macOS 26 oder 27 und nicht interaktiv getestet. **PDF-Export und lokale KI sind für macOS noch nicht eingerichtet.**
+
+Installation: Das Disk-Image öffnen und PlotMathika in den Programme-Ordner ziehen. Die Testversion ist nicht mit einer Apple Developer ID signiert oder von Apple notarisiert. macOS kann daher das erste Öffnen blockieren. Falls die Datei aus dieser vertrauenswürdigen Quelle stammt: einmal öffnen und dann in Systemeinstellungen → Datenschutz & Sicherheit gegebenenfalls „Dennoch öffnen“ wählen. [Apple-Anleitung](https://support.apple.com/de-de/102445).
+
 ## Vorherige Installationspakete: Version 0.28.45
 
 - [Ubuntu amd64 – DEB-Paket](plotmathika_0.28.45-1_amd64.deb?raw=true)
