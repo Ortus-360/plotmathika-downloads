@@ -2,11 +2,19 @@
 
 PlotMathika verbindet 2D- und 3D-Plots, Kurvendiskussion, Mathematiktrainer, PM-Calc, Arbeitsblätter und die Zeichenwerkstatt **Zirkel und Lineal**.
 
-Die aktuellen Installationspakete enthalten den Programmstand **0.28.45**; die Programmübersicht beschreibt Version 0.28.28. Version 0.28.44 wurde unter Windows und Ubuntu geprüft; Version 0.28.45 wurde unter Ubuntu und unter Windows/Wine gebaut und gestartet.
+Die aktuellen Installationspakete enthalten den Programmstand **0.28.46**; die Programmübersicht beschreibt Version 0.28.28. Version 0.28.44 wurde unter Windows und Ubuntu geprüft; Version 0.28.46 behebt einen Windows-Startfehler und wurde unter Ubuntu sowie unter Windows/Wine gebaut und gestartet.
 
 [Cover herunterladen](cover/PlotMathika-Cover-02-hell.png)
 
-## Installationspakete: Version 0.28.45
+## Installationspakete: Version 0.28.46
+
+- [Ubuntu amd64 – DEB-Paket](plotmathika_0.28.46-1_amd64.deb?raw=true)
+- [Windows x64 – Installationsprogramm](PlotMathika-0.28.46-Win64-Setup.exe?raw=true)
+- [Prüfsummen](SHA256SUMS)
+
+**Windows:** Version 0.28.45 kann beim Start einen Bitmap-Fehler anzeigen. Bitte die korrigierte Version 0.28.46 verwenden.
+
+## Vorherige Installationspakete: Version 0.28.45
 
 - [Ubuntu amd64 – DEB-Paket](plotmathika_0.28.45-1_amd64.deb?raw=true)
 - [Windows x64 – Installationsprogramm](PlotMathika-0.28.45-Win64-Setup.exe?raw=true)
@@ -52,7 +60,7 @@ Unter Windows das Installationsprogramm ausführen. PlotMathika wird für das ak
 Unter Ubuntu im Downloadordner ausführen.
 
 ```bash
-sudo apt install ./plotmathika_0.28.45-1_amd64.deb
+sudo apt install ./plotmathika_0.28.46-1_amd64.deb
 ```
 
 Die Pakete enthalten Beispiele, Lernmaterial und die Zeicheninstrumente. Der optionale KI-Dialog benötigt ein separat eingerichtetes lokales Modell. Bei Version 0.28.28 benötigt der Zeitstrahl unter Ubuntu die [separate Inhaltsdatei ohne Porträts](zusatzdateien/mathematikgeschichte.json?raw=true).

@@ -1,3 +1,8 @@
+# Version 0.28.46 – 4. Dezember 2026
+
+- Windows-Programmstart repariert: Anwendungssymbol in einem mit Lazarus kompatiblen Bitmap-Format gespeichert; das Symbol wird unter Windows über die Programmressource geladen. Unter Ubuntu verhindern Symbolfehler den Programmstart nicht mehr.
+- Ubuntu- und Windows-Build erfolgreich. Der ursprüngliche Symbolfehler wurde unter Wine reproduziert; das neue Symbol und der tatsächliche Start des Windows-Hauptfensters wurden geprüft. Das reguläre Windows-Versionsarchiv steht noch aus.
+
 # Version 0.28.45 – 4. Dezember 2026
 
 - Projektdateien öffnen und speichern standardmäßig im Ordner dokumente; unter Linux werden Beispiele bei Bedarf in einen beschreibbaren persönlichen Ordner kopiert.
