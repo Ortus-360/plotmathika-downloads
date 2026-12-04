@@ -1,3 +1,79 @@
+# Version 0.28.45 – 4. Dezember 2026
+
+- Projektdateien öffnen und speichern standardmäßig im Ordner dokumente; unter Linux werden Beispiele bei Bedarf in einen beschreibbaren persönlichen Ordner kopiert.
+- Anwendungssymbol und Installationspakete aktualisiert. Ubuntu- und Windows-Build, Programmstart und Tic-Tac-Toe-Tests unter Wine geprüft; Paketdateien und Windows-Installation unter Wine geprüft. Der allgemeine Ubuntu-Kerntest scheitert wie bereits bei 0.28.44 an einer Vektor-Legende mit Umlaut. Das reguläre Windows-Versionsarchiv steht noch aus.
+
+# Version 0.28.44 – 4. Dezember 2026
+
+- Tic-Tac-Toe: Beschriftungen mittig über den Auswahlfeldern, Breite und Höhe nebeneinander, Gewinn-Reihe ausgeschrieben und Auswahlbreiten an den Inhalt angepasst.
+- Ubuntu-Build, Tic-Tac-Toe-Tests und Oberflächenvorschau erfolgreich; reguläres Windows-Versionsarchiv steht noch aus.
+
+# Version 0.28.43 – 4. Dezember 2026
+
+- Tic-Tac-Toe: Auswahlfelder und Beschriftungen in zwei zentrierten Spalten angeordnet; bei breiterem Fenster bleibt der Einstellbereich zentriert.
+- Ubuntu-Build, Tic-Tac-Toe-Tests und Ubuntu-Oberflächenvorschau geprüft; reguläres Windows-Versionsarchiv steht noch aus.
+
+# Version 0.28.42 – 4. Dezember 2026
+
+- Tic-Tac-Toe: Spielfeld bis 10×10 und einstellbare Gewinnlänge 3 bis 6. Gewinnprüfung, Anzeige und Computersuche berücksichtigen die gewählten Einstellungen.
+- Ubuntu- und Windows-Build erfolgreich; Tests für Gitter bis 10×10, Gewinnlängen 3–6, Computerzüge und Zeitlimits unter Ubuntu und Windows/Wine erfolgreich. Reguläres Versionsarchiv steht noch aus.
+
+# Version 0.28.41 – 4. Dezember 2026
+
+- Tic-Tac-Toe: auswählbare rechteckige Spielfelder von 3×3 bis 5×5, Computer gegen Computer, regelbares Zugtempo und getrennte Bedenkzeiten für Menschen und Computer. Drei Zeichen in Folge gewinnen. Größere Felder verwenden eine begrenzte Vorausschau.
+- Ubuntu- und Windows-Build sowie Spielbaum-, Gitter-, Zeitablauf-, Abbruch- und Computerpartie-Tests erfolgreich, Windows-Tests unter Wine. Deine Bedenkzeit ist standardmäßig unbegrenzt; Computersucheinheiten werden im Hintergrund ausgeführt. Reguläres Versionsarchiv steht noch aus.
+
+# Version 0.28.40 – 4. Dezember 2026
+
+- Tic-Tac-Toe erhält ein Symbol direkt neben dem Hanoi-Symbol in der Hauptsymbolleiste.
+- Ubuntu- und Windows-Build sowie Ubuntu-Programmstart erfolgreich. Windows-Oberflächentest und reguläres Versionsarchiv stehen noch aus.
+
+# Version 0.28.39 – 4. Dezember 2026
+
+- Tic-Tac-Toe als praktisches Beispiel: Spiel gegen einen optimalen Computer oder zu zweit, Strategiehinweise, Spielbaum und mathematische Erklärung.
+- Ubuntu- und Windows-Build erfolgreich; vollständiger Spielbaum gegen menschliche Züge, Mausbedienung, Tipps, Spielende und flexibles Hilfefenster getestet. Windows-Oberflächentest und reguläres Versionsarchiv stehen noch aus.
+
+# Version 0.28.38 – 4. Dezember 2026
+
+- Geometrie-Zeichnungen: Maushinweise erhalten anhand der Schriftgröße berechnete Abstände und einen größeren unteren Rand.
+- Ubuntu- und Windows-Build erfolgreich; die vollständig sichtbaren Maushinweise wurden unter Ubuntu anhand einer gezeichneten Vorschau geprüft. Windows-Oberflächentest und reguläres Versionsarchiv stehen noch aus.
+
+# Version 0.28.37 – 4. Dezember 2026
+
+- Hanoi: Zielbeschriftung erhält ausreichend Platz; Infoblock tiefer; Fensternavigation ergänzt. Hilfeabsätze umbrechen und positionieren sich abhängig von der Fensterbreite.
+- Ubuntu- und Windows-Build erfolgreich; Hanoi-Navigation und Hilfelayout bei breiter und schmaler Fenstergröße getestet. Visuelle Prüfung unter Windows und reguläres Versionsarchiv stehen noch aus.
+
+# Version 0.28.36 – 4. Dezember 2026
+
+- Hanoi: Infoblock abgesetzt und Startlayout korrigiert, Temporegler mit höherer Maximalgeschwindigkeit sowie erweitertes Fenster für Mathematik und Regeln.
+- Ubuntu- und Windows-Build sowie Hanoi-Tests einschließlich Startlayout und Temporegler erfolgreich. Visuelle Prüfung unter Windows und reguläres Versionsarchiv stehen noch aus.
+
+# Version 0.28.35 – 3. Dezember 2026
+
+- Hanoi: Zielbeschriftung mit größerem Abstand, Mindestzugzahl blau und fett, Animationstempo für die automatische Lösung einstellbar.
+- Ubuntu- und Windows-Build erfolgreich; Tempoänderung während der Vorführung und Hanoi-Spielabläufe geprüft. Windows-Oberflächentest und reguläres Versionsarchiv stehen noch aus.
+
+# Version 0.28.34 – 3. Dezember 2026
+
+- Hanoi: Zielstab vor dem ersten Zug auswählbar und grün markiert; Zug- und Scheibenzahlen farbig und fett hervorgehoben. Die Vorführung verwendet den ausgewählten Zielstab.
+- Ubuntu- und Windows-Build erfolgreich; Zielwahl, Vorführung zum gewählten Ziel sowie Farbwechsel der Zugzahl geprüft. Windows-Oberflächentest und reguläres Versionsarchiv stehen noch aus.
+
+# Version 0.28.33 – 3. Dezember 2026
+
+- Hanoi: Infoblock mit abgesetzter erster Zeile und mittiger, größerer grüner Erfolgsmeldung.
+- Ubuntu- und Windows-Build erfolgreich; Erfolgsmeldung bei Spielende und Neustart geprüft. Der Windows-Oberflächentest und das reguläre Versionsarchiv stehen noch aus.
+
+# Version 0.28.32 – 3. Dezember 2026
+
+- Turm von Hanoi: Spieltisch und Beschriftung angepasst, abgerundete hellblaue Schaltflächen, bogenförmige Animation und Ziehen der obersten Scheibe mit der Maus.
+- Ubuntu- und Windows-Build erfolgreich; gültiges und ungültiges Ziehen sowie die Lösungsfolgen geprüft. Der Windows-Oberflächentest und das reguläre Versionsarchiv stehen noch aus.
+
+# Version 0.28.31 – 3. Dezember 2026
+
+- Analysis: Untermenü Numerische Mathematik mit numerischer Ableitung, Integration und Grenzwerten sowie Regression, Iteration und praktischen Beispielen.
+- Turm von Hanoi: interaktives Spiel, animierte Lösung, Zugzähler und Erklärung der Rekursion; Symbol neben PM-Calc.
+- Heron-Verfahren als schrittweise Wurzelberechnung. Ubuntu- und Windows-Build erfolgreich; Hanoi-Lösungsfolgen für 1 bis 8 Scheiben und Ubuntu-Programmstart geprüft. Ein vollständiger Windows-Oberflächentest und das reguläre Versionsarchiv stehen noch aus.
+
 # Version 0.28.30 – 3. Dezember 2026
 
 - KI-Zeichnungen erkennen Skizzenzeilen auch bei der im Chat unterstützten Markdown-Formatierung. Mehrdeutige oder ungültige Angaben bleiben ausgeschlossen.
