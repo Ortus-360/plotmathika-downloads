@@ -2,17 +2,18 @@
 
 PlotMathika verbindet 2D- und 3D-Plots, Kurvendiskussion, Mathematiktrainer, PM-Calc, Arbeitsblätter und die Zeichenwerkstatt **Zirkel und Lineal**.
 
-Die aktuellen Installationspakete enthalten den Programmstand **0.28.46**; die Programmübersicht beschreibt Version 0.28.28. Version 0.28.44 wurde unter Windows und Ubuntu geprüft; Version 0.28.46 behebt einen Windows-Startfehler und wurde unter Ubuntu sowie unter Windows/Wine gebaut und gestartet.
+Aktuell stehen das Windows-Installationsprogramm **0.28.47** und das Ubuntu-Paket **0.28.46** bereit; die Programmübersicht beschreibt Version 0.28.28. Der neue Windows-Installer bietet die Wahl zwischen einer Installation für das aktuelle Konto und für alle Benutzer.
 
 [Cover herunterladen](cover/PlotMathika-Cover-02-hell.png)
 
-## Installationspakete: Version 0.28.46
+## Aktuelle Installationspakete
 
-- [Ubuntu amd64 – DEB-Paket](plotmathika_0.28.46-1_amd64.deb?raw=true)
-- [Windows x64 – Installationsprogramm](PlotMathika-0.28.46-Win64-Setup.exe?raw=true)
+- [Ubuntu amd64 – DEB-Paket 0.28.46](plotmathika_0.28.46-1_amd64.deb?raw=true)
+- [Windows x64 – Installationsprogramm 0.28.47](PlotMathika-0.28.47-Win64-Setup.exe?raw=true)
+- [Windows x64 – vorherige Version 0.28.46](PlotMathika-0.28.46-Win64-Setup.exe?raw=true)
 - [Prüfsummen](SHA256SUMS)
 
-**Windows:** Version 0.28.45 kann beim Start einen Bitmap-Fehler anzeigen. Bitte die korrigierte Version 0.28.46 verwenden.
+**Windows:** Version 0.28.45 kann beim Start einen Bitmap-Fehler anzeigen. Bitte eine korrigierte Version ab 0.28.46 verwenden.
 
 ## Vorherige Installationspakete: Version 0.28.45
 
@@ -35,7 +36,7 @@ Modell und Ordner können ohne Anmeldung im Trainer gewählt werden. Die KI-Lauf
 
 Unter Windows lädt der Startmenüeintrag **KI einrichten** eines oder beide Modelle in den Ordner `SLM` und prüft die SHA-256-Werte. Unter Ubuntu kann die heruntergeladene GGUF-Datei im Trainer über **Modell wählen** ausgewählt werden. Im Ubuntu-Systempaket ist der Standardordner `/usr/lib/plotmathika/SLM`; die Modelldatei darf auch im persönlichen Ordner liegen.
 
-Die Pakete wurden erstellt und auf ihren Inhalt geprüft; ein vollständiger Installationstest des neuen Windows-Installers steht noch aus. Der Zeitstrahl ist ohne Porträts enthalten.
+Der Windows-Installer 0.28.47 wurde einschließlich beider Installationsarten unter Wine geprüft; ein Test auf einem echten Windows-Mehrbenutzersystem steht noch aus. Der Zeitstrahl ist ohne Porträts enthalten.
 
 ## Vorherige Installationspakete: Version 0.28.29
 
@@ -55,7 +56,7 @@ Die Pakete wurden erstellt und auf ihren Inhalt geprüft; ein vollständiger Ins
 - [Versionshistorie](Versionshistorie.md)
 - [SHA-256-Prüfsummen](SHA256SUMS)
 
-Unter Windows das Installationsprogramm ausführen. PlotMathika wird für das aktuelle Benutzerkonto installiert und erscheint im Startmenü.
+Unter Windows das Installationsprogramm ausführen und zwischen der Installation für das aktuelle Konto und für alle Benutzer wählen. Für die Installation für alle Benutzer sind Administratorrechte erforderlich. Persönliche Dateien und KI-Modelle werden bei dieser Installationsart im jeweiligen Benutzerprofil abgelegt.
 
 Unter Ubuntu im Downloadordner ausführen.
 

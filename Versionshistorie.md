@@ -1,3 +1,8 @@
+# Version 0.28.47 – 4. Dezember 2026
+
+- Windows-Installer bietet die Wahl zwischen Installation für das eigene Konto und für alle Benutzer. Bei globaler Installation erhalten Benutzer eigene beschreibbare Projekt-, Arbeitsblatt-, Zeichenblatt- und Modellordner.
+- Ubuntu- und Windows-Build erfolgreich. Beide Installationsarten, frei gewählter Zielordner und persönliche Dateien unter Windows/Wine geprüft. Die Auswahl und Rechtevergabe unter einem echten Windows-Mehrbenutzersystem und das reguläre Windows-Versionsarchiv stehen noch aus.
+
 # Version 0.28.46 – 4. Dezember 2026
 
 - Windows-Programmstart repariert: Anwendungssymbol in einem mit Lazarus kompatiblen Bitmap-Format gespeichert; das Symbol wird unter Windows über die Programmressource geladen. Unter Ubuntu verhindern Symbolfehler den Programmstart nicht mehr.
